@@ -19,6 +19,10 @@ a{color:#0b5ed7}
 <h2>تسجيل الدخول بحساب Google والنسخ الاحتياطي</h2>
 <p>إذا اختار المستخدم تفعيل النسخ الاحتياطي عبر Google، يطلب التطبيق صلاحية واحدة فقط: مساحة التطبيق الخاصة في Google Drive (drive.appdata). هذه المساحة مخفية، ولا يستطيع التطبيق من خلالها رؤية أي ملف آخر في Drive. يُستخدم الإذن فقط لحفظ نسخة احتياطية من بيانات التطبيق واسترجاعها بطلب المستخدم. لا يصل ملف النسخة إلى المطوّر ولا إلى أي طرف ثالث.</p>
 <p>يلتزم استخدام التطبيق لمعلومات Google بسياسة Google API Services User Data Policy، بما فيها متطلبات الاستخدام المحدود (Limited Use).</p>
+<h2>تقويم الهاتف (اختياري)</h2>
+<p>إذا فعّل المستخدم ميزة التقويم، يطلب التطبيق إذن قراءة وكتابة التقويم من أندرويد، ويضيف مواعيد الجلسات إلى تقويم الهاتف الذي يختاره، ويقرأ التقويم لتجنّب التعارض مع مواعيد قائمة. الميزة متوقفة افتراضياً ولا تعمل بدون موافقة المستخدم.</p>
+<p>العنوان الافتراضي للموعد عام (مثل "جلسة محكمة") ولا يتضمن أسماء الموكلين أو أرقام القضايا ما لم يختر المستخدم غير ذلك. هذه المواعيد تُحفظ في تقويم الهاتف نفسه. إذا كان هذا التقويم مرتبطاً بحساب (مثل Google Calendar)، قد يزامنه الهاتف أو تطبيق التقويم مع ذلك الحساب أو مع ساعة ذكية حسب إعدادات المستخدم، وهذه المزامنة يديرها نظام الهاتف وتطبيق التقويم وليس تطبيقنا. التطبيق لا يتصل بواجهة Google Calendar، ولا نستلم بيانات التقويم ولا نشاركها.</p>
+<p>يمكن للمستخدم إيقاف الميزة من إعدادات التطبيق، وسحب إذن التقويم من إعدادات أندرويد، وحذف المواعيد المضافة من تطبيق التقويم.</p>
 <h2>المشاركة والإعلانات</h2>
 <p>لا نبيع بيانات المستخدم ولا نشاركها ولا نعرض إعلانات ولا نستخدم أدوات تتبع.</p>
 <h2>حذف البيانات</h2>
@@ -34,6 +38,10 @@ a{color:#0b5ed7}
 <h2>Google sign-in and backup</h2>
 <p>If the user turns on Google backup, the app requests one permission only: access to its own private app data folder in Google Drive (drive.appdata). This folder is hidden, and the app cannot see any other file in Drive through it. The permission is used only to save and restore a backup of the app's data when the user asks. The backup file is not sent to the developer or to any third party.</p>
 <p>The app's use of Google user data follows the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<h2>Phone calendar (optional)</h2>
+<p>If the user turns on the calendar feature, the app asks Android for permission to read and write the calendar. It adds session dates to the phone calendar the user chooses, and reads the calendar to avoid clashes with existing events. The feature is off by default and does not run without the user's consent.</p>
+<p>The default event title is generic (for example "Court hearing") and does not include client names or case numbers unless the user chooses otherwise. These events are stored in the phone's own calendar. If that calendar is linked to an account (such as Google Calendar), the phone or the calendar app may sync it to that account or to a smartwatch, depending on the user's settings. That sync is handled by the phone system and the calendar app, not by our app. The app does not connect to the Google Calendar API, and we do not receive or share calendar data.</p>
+<p>The user can turn the feature off in the app settings, revoke the calendar permission in Android settings, and delete the added events from the calendar app.</p>
 <h2>Sharing and ads</h2>
 <p>We do not sell or share user data, show ads, or use tracking tools.</p>
 <h2>Deleting data</h2>
